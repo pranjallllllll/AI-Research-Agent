@@ -1,0 +1,9 @@
+=== Research Report ===
+Topic: Can We See Light Itself?
+
+Summary:
+The human visual system is adapted to detect certain forms of light, specifically in a narrow part of the electromagnetic spectrum. While we cannot see light in its pure form, we perceive its effects and the objects it illuminates. Our eyes translate specific wavelengths of light into the vibrant images we experience. Thus, although we see the results of light (what it illuminates), we do not see light itself as a distinct object.
+
+Sources:
+- https://www.wikipedia.org/
+- https://www.duckduckgo.com/
